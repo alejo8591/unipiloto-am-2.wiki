@@ -1,6 +1,6 @@
 # Material de Apoyo y Complemento para Diplomado-AM2
 
-En este espacio se colocara información, artículos, cursos, e-books y material que pueda servir de apoyo y complemento para el Diplomado de Desarrollo de Aplicaciones Móviles 2 algunos en :
+En este espacio se colocara información, artículos, cursos, e-books y material que pueda servir de apoyo y complemento para el Diplomado de Desarrollo de Aplicaciones Móviles 2 algunos en español (los básicos para aprender) y el resto en ingles:
 
 ### CSS
 * [Introducción a CSS - Conceptos básicos y necesarios](http://bit.ly/1Hqc7wF)
