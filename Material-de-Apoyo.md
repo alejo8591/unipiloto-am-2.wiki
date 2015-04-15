@@ -2,13 +2,13 @@
 
 En este espacio se colocara información, artículos, cursos, e-books y material que pueda servir de apoyo y complemento para el Diplomado de Desarrollo de Aplicaciones Móviles 2 algunos en español (los básicos para aprender) y el resto en ingles:
 
-### CSS
+#### CSS
 * [Introducción a CSS - Conceptos básicos y necesarios](http://bit.ly/1Hqc7wF)
 * [Estructura con CSS - Conceptos básicos](http://bit.ly/1PKFHk2)
 * [CSS avanzado](http://bit.ly/1FSuiJg)
 * [Guía Completa de CSS3](http://bit.ly/1JJpW8H)
 
-### Git
+#### Git
 * [Git Immersion en Español; comandos y características de este sistema de control de versiones](http://bit.ly/1FSulER)
 * [Guía Simple de Git](http://rogerdudler.github.io/git-guide/)
 * [Gitmagic](http://stanford.io/1OcBDoW)
@@ -18,7 +18,7 @@ En este espacio se colocara información, artículos, cursos, e-books y material
 #### HTML5
 * [DIVE INTO HTML5](http://bit.ly/1FSvoEM)
 
-### JavaScript
+#### JavaScript
 * [Jardín de JavaScript - Conceptos básicos y necesarios](http://bit.ly/1IK0H8u)
 * [Introducción a JavaScript - Conceptos básicos](http://bit.ly/1IbLidM)
 * [Introducción a AJAX](http://bit.ly/1OcCMwI)
