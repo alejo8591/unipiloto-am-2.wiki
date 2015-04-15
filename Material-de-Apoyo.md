@@ -4,7 +4,7 @@ En este espacio se colocara información, artículos, cursos, e-books y material
 
 ### CSS
 * [Introducción a CSS - Conceptos básicos y necesarios](http://bit.ly/1Hqc7wF)
-* [Estructura con CSS .- Conceptos básicos](http://bit.ly/1PKFHk2)
+* [Estructura con CSS - Conceptos básicos](http://bit.ly/1PKFHk2)
 * [CSS avanzado](http://bit.ly/1FSuiJg)
 * [Guía Completa de CSS3](http://bit.ly/1JJpW8H)
 
@@ -44,3 +44,8 @@ Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 * [Learn Regex The Hard Way - Zed. A. Shaw](http://bit.ly/1FP4oJf)
 * [The Bastards Book of Regular Expressions: Finding Patterns in Everyday Text  - Dan Nguyen](http://bit.ly/1CLS70A)
 * [The 30 Minute Regex Tutorial - Jim Hollenhorst](http://bit.ly/1yq2PyN)
+
+#### Web Performance
+* [Book of Speed - Stoyan Stefanov](http://bit.ly/1OcFl1W)
+* [High Performance Browser Networking - Ilya Grigorik](http://bit.ly/1FIjKd4)
+* [Mature Optimization - Carlos Bueno](http://bit.ly/1CYSQMD)
