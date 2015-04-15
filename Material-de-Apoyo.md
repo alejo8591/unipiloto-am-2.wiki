@@ -15,10 +15,15 @@ En este espacio se colocara información, artículos, cursos, e-books y material
 * [Pro Git - Guia Oficial de Git](http://bit.ly/1ypZ7Fc)
 * [A Visual Git Reference](http://bit.ly/1CLNNOZ)
 
+#### HTML5
+* [DIVE INTO HTML5](http://bit.ly/1FSvoEM)
+* [Introducción a Node.JS a través de Koans](http://bit.ly/1OcD4Uq)
+
 ### JavaScript
 * [Jardín de JavaScript - Conceptos básicos y necesarios](http://bit.ly/1IK0H8u)
 * [Introducción a JavaScript - Conceptos básicos](http://bit.ly/1IbLidM)
 * [Introducción a AJAX](http://bit.ly/1OcCMwI)
+* [Escribir JavaScript Modular con AMD, CommonJS y ES Harmony](http://bit.ly/1b1Pmmp)
 
 #### jQuery
 * [Fundamentos de jQuery](http://bit.ly/1OcD1YV)
