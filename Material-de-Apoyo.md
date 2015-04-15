@@ -1,6 +1,6 @@
 # Material de Apoyo y Complemento para Diplomado-AM2
 
-En este espacio se colocara información, artículos, cursos, e-books y material que pueda servir de apoyo y complemento para el Diplomado de Desarrollo de Aplicaciones Móviles 2:
+En este espacio se colocara información, artículos, cursos, e-books y material que pueda servir de apoyo y complemento para el Diplomado de Desarrollo de Aplicaciones Móviles 2 algunos en :
 
 ### CSS
 * [Introducción a CSS - Conceptos básicos y necesarios](http://bit.ly/1Hqc7wF)
@@ -17,7 +17,6 @@ En este espacio se colocara información, artículos, cursos, e-books y material
 
 #### HTML5
 * [DIVE INTO HTML5](http://bit.ly/1FSvoEM)
-* [Introducción a Node.JS a través de Koans](http://bit.ly/1OcD4Uq)
 
 ### JavaScript
 * [Jardín de JavaScript - Conceptos básicos y necesarios](http://bit.ly/1IK0H8u)
@@ -31,3 +30,17 @@ En este espacio se colocara información, artículos, cursos, e-books y material
 #### Node.JS
 * [El Libro para Principiantes en Node.JS](http://bit.ly/libro-nodejs)
 * [Introducción a Node.JS a través de Koans](http://bit.ly/1OcD4Uq)
+
+#### MOOCs
+Plataformas de aprendizaje, algunas habladas en clase por ustedes:
+* [Coursera](https://www.coursera.org/)
+* [edX](https://www.edx.org/)
+* [FutureLearn](https://www.futurelearn.com/)
+* [MIT OCW](http://ocw.mit.edu/OcwWeb/web/home/home/index.htm)
+* [NPTEL](http://nptel.ac.in/courses.php?disciplineId=106)
+* [Udacity](https://www.udacity.com/)
+
+#### Regular Expressions
+* [Learn Regex The Hard Way - Zed. A. Shaw](http://bit.ly/1FP4oJf)
+* [The Bastards Book of Regular Expressions: Finding Patterns in Everyday Text  - Dan Nguyen](http://bit.ly/1CLS70A)
+* [The 30 Minute Regex Tutorial - Jim Hollenhorst](http://bit.ly/1yq2PyN)
