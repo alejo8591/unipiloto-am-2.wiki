@@ -13,3 +13,4 @@ En este espacio se colocara información, artículos, cursos, e-books y material
 * [Guía Simple de Git](http://rogerdudler.github.io/git-guide/)
 * [Gitmagic](http://stanford.io/1OcBDoW)
 * [Pro Git - Guia Oficial de Git](http://bit.ly/1ypZ7Fc)
+* [A Visual Git Reference](http://bit.ly/1CLNNOZ)
