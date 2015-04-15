@@ -23,6 +23,10 @@ En este espacio se colocara información, artículos, cursos, e-books y material
 * [Introducción a JavaScript - Conceptos básicos](http://bit.ly/1IbLidM)
 * [Introducción a AJAX](http://bit.ly/1OcCMwI)
 * [Escribir JavaScript Modular con AMD, CommonJS y ES Harmony](http://bit.ly/1b1Pmmp)
+* [Eloquent JavaScript 2nd edition - Marijn Haverbeke](http://bit.ly/1rvIq13)
+* [Google JavaScript Style Guide](http://bit.ly/1au9893)
+* [JavaScript Bible](http://bit.ly/1PKP8A2)
+* [The JavaScript Tutorial](http://bit.ly/1IK1UwH)
 
 #### jQuery
 * [Fundamentos de jQuery](http://bit.ly/1OcD1YV)
