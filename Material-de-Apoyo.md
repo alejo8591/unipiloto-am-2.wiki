@@ -56,3 +56,14 @@ Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 * [Book of Speed - Stoyan Stefanov](http://bit.ly/1OcFl1W)
 * [High Performance Browser Networking - Ilya Grigorik](http://bit.ly/1FIjKd4)
 * [Mature Optimization - Carlos Bueno](http://bit.ly/1CYSQMD)
+
+#### Windows 8
+* [Programming Windows 8 Apps with HTML, CSS, and JavaScript (v1)](http://bit.ly/1HqgqIm)
+* [Programming Windows 8 Apps with HTML, CSS, and JavaScript (v2, incomplete)](http://bit.ly/1aSiFqV)
+
+#### Windows Phone
+* [Developing An Advanced Windows Phone 7.5 App That Connects To The Cloud](http://bit.ly/1CLWF7p)
+* [Programming Windows Phone 7](http://bit.ly/1Dh9sCh)
+* [Windows Phone Programming Blue Book](http://bit.ly/1JJv5O4)
+* [Windows Phone 8 Development Succinctly - Matteo Pagani](http://bit.ly/1DGdTZ2)
+* [Windows Phone 8.1 Development for Absolute Beginners](http://bit.ly/1IbPOcl)
