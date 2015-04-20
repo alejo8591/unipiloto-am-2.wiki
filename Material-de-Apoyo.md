@@ -27,14 +27,22 @@ En este espacio se colocara información, artículos, cursos, e-books y material
 * [JavaScript Bible](http://bit.ly/1PKP8A2)
 * [The JavaScript Tutorial](http://bit.ly/1IK1UwH)
 
-#### JavaScript (AngularJS)
+#### JavaScript: AngularJS
 * [Manual de AngularJS por DesarrolloWeb.com](https://drive.google.com/file/d/0By20oENHm0_ZdTZldFoyeGZTVzQ/view)
 
-##### Guia de JavaScript
+#### JavaScript: Expresiones Regulares
+
+* [Teoria de Expresiones Regulares en JavaScript](http://eloquentjavascript.net/09_regexp.html 
+* [Expresiones Regulares por MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions)
+* [JavaScript y las expresiones regulares con Unicode](https://mathiasbynens.be/notes/javascript-unicode) 
+* [Excelente Editor y Debug de expresiones regulares “Regular Expressions 101"](http://regex101.com/)
+* [Un editor de expresiones regulares javascript](http://scriptular.com/)
+
+##### JavaScript: Guias de Estilo
 * [Google JavaScript Style Guide](http://bit.ly/1au9893)
 * [Mozilla Developer Network's JavaScript Guide](http://mzl.la/1yq4JPW)
 
-##### jQuery
+##### JavaScript: jQuery
 * [Fundamentos de jQuery](http://bit.ly/1OcD1YV)
 
 ### MOOCs
@@ -58,6 +66,8 @@ Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 * [Learn Regex The Hard Way - Zed. A. Shaw](http://bit.ly/1FP4oJf)
 * [The Bastards Book of Regular Expressions: Finding Patterns in Everyday Text  - Dan Nguyen](http://bit.ly/1CLS70A)
 * [The 30 Minute Regex Tutorial - Jim Hollenhorst](http://bit.ly/1yq2PyN)
+* [Regular Expression: Match Unicode Block Range](http://kourge.net/projects/regexp-%20unicode-block)
+* [Regular Expression tools](http://www.regexper.com/)
 
 #### Web Performance
 * [Book of Speed - Stoyan Stefanov](http://bit.ly/1OcFl1W)
