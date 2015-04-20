@@ -32,7 +32,7 @@ En este espacio se colocara información, artículos, cursos, e-books y material
 
 ##### JavaScript: Expresiones Regulares
 
-* [Teoria de Expresiones Regulares en JavaScript](http://eloquentjavascript.net/09_regexp.html 
+* [Teoria de Expresiones Regulares en JavaScript](http://eloquentjavascript.net/09_regexp.html) 
 * [Expresiones Regulares por MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions)
 * [JavaScript y las expresiones regulares con Unicode](https://mathiasbynens.be/notes/javascript-unicode) 
 * [Excelente Editor y Debug de expresiones regulares “Regular Expressions 101"](http://regex101.com/)
