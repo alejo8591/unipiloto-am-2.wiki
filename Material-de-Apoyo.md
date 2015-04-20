@@ -27,10 +27,10 @@ En este espacio se colocara información, artículos, cursos, e-books y material
 * [JavaScript Bible](http://bit.ly/1PKP8A2)
 * [The JavaScript Tutorial](http://bit.ly/1IK1UwH)
 
-#### JavaScript: AngularJS
+##### JavaScript: AngularJS
 * [Manual de AngularJS por DesarrolloWeb.com](https://drive.google.com/file/d/0By20oENHm0_ZdTZldFoyeGZTVzQ/view)
 
-#### JavaScript: Expresiones Regulares
+##### JavaScript: Expresiones Regulares
 
 * [Teoria de Expresiones Regulares en JavaScript](http://eloquentjavascript.net/09_regexp.html 
 * [Expresiones Regulares por MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions)
