@@ -37,14 +37,6 @@ En este espacio se colocara información, artículos, cursos, e-books y material
 ##### jQuery
 * [Fundamentos de jQuery](http://bit.ly/1OcD1YV)
 
-#### Node.JS
-* [El Libro para Principiantes en Node.JS](http://bit.ly/libro-nodejs)
-* [Introducción a Node.JS a través de Koans](http://bit.ly/1OcD4Uq)
-* [Video Introducción a Node.JS por DesarrolloWeb.com](https://www.youtube.com/watch?v=a7XOVa5rybg)
-* [Video Introducción a Node.JS por DesarrolloWeb.com](https://www.youtube.com/watch?v=a7XOVa5rybg)
-* [Node.JS es mucho más que Javascript del lado del servidor por DesarrolloWeb.com](https://www.youtube.com/watch?v=9kk1A5_IaQ0)
-* [Arquitectura de la web con Node.JS por DesarrolloWeb.com](https://www.youtube.com/watch?v=M78gCRhqeUA)
-
 ### MOOCs
 Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 * [Coursera](https://www.coursera.org/)
@@ -53,6 +45,14 @@ Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 * [MIT OCW](http://ocw.mit.edu/OcwWeb/web/home/home/index.htm)
 * [NPTEL](http://nptel.ac.in/courses.php?disciplineId=106)
 * [Udacity](https://www.udacity.com/)
+
+#### Node.JS
+* [El Libro para Principiantes en Node.JS](http://bit.ly/libro-nodejs)
+* [Introducción a Node.JS a través de Koans](http://bit.ly/1OcD4Uq)
+* [Video Introducción a Node.JS por DesarrolloWeb.com](https://www.youtube.com/watch?v=a7XOVa5rybg)
+* [Video Introducción a Node.JS por DesarrolloWeb.com](https://www.youtube.com/watch?v=a7XOVa5rybg)
+* [Node.JS es mucho más que Javascript del lado del servidor por DesarrolloWeb.com](https://www.youtube.com/watch?v=9kk1A5_IaQ0)
+* [Arquitectura de la web con Node.JS por DesarrolloWeb.com](https://www.youtube.com/watch?v=M78gCRhqeUA)
 
 #### Regular Expressions
 * [Learn Regex The Hard Way - Zed. A. Shaw](http://bit.ly/1FP4oJf)
