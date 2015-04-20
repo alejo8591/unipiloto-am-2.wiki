@@ -27,6 +27,9 @@ En este espacio se colocara información, artículos, cursos, e-books y material
 * [JavaScript Bible](http://bit.ly/1PKP8A2)
 * [The JavaScript Tutorial](http://bit.ly/1IK1UwH)
 
+#### JavaScript (AngularJS)
+* [Manual de AngularJS por DesarrolloWeb.com](https://drive.google.com/file/d/0By20oENHm0_ZdTZldFoyeGZTVzQ/view)
+
 ##### Guia de JavaScript
 * [Google JavaScript Style Guide](http://bit.ly/1au9893)
 * [Mozilla Developer Network's JavaScript Guide](http://mzl.la/1yq4JPW)
@@ -37,6 +40,10 @@ En este espacio se colocara información, artículos, cursos, e-books y material
 #### Node.JS
 * [El Libro para Principiantes en Node.JS](http://bit.ly/libro-nodejs)
 * [Introducción a Node.JS a través de Koans](http://bit.ly/1OcD4Uq)
+* [Video Introducción a Node.JS por DesarrolloWeb.com](https://www.youtube.com/watch?v=a7XOVa5rybg)
+* [Video Introducción a Node.JS por DesarrolloWeb.com](https://www.youtube.com/watch?v=a7XOVa5rybg)
+* [Node.JS es mucho más que Javascript del lado del servidor por DesarrolloWeb.com](https://www.youtube.com/watch?v=9kk1A5_IaQ0)
+* [Arquitectura de la web con Node.JS por DesarrolloWeb.com](https://www.youtube.com/watch?v=M78gCRhqeUA)
 
 ### MOOCs
 Plataformas de aprendizaje, algunas habladas en clase por ustedes:
