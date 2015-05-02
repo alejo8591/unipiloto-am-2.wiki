@@ -60,12 +60,23 @@ Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 * [Udacity](https://www.udacity.com/)
 
 #### Node.JS
+##### Libros o E-books, Artículos de Interes
 * [El Libro para Principiantes en Node.JS](http://bit.ly/libro-nodejs)
+* [Manual sobre Nodejs por DesarrolloWeb.com](http://bit.ly/manual-nodejs)
+* [Node.JS por Genbetadev.com](http://ow.ly/MqRvx)
 * [Introducción a Node.JS a través de Koans](http://bit.ly/1OcD4Uq)
-* [Video Introducción a Node.JS por DesarrolloWeb.com](https://www.youtube.com/watch?v=a7XOVa5rybg)
+* [¿Cómo funciona Node.js? por Genbetadev.com](http://ow.ly/MqRdK)
+* [Node.JS y NPM por Genbetadev.com](http://ow.ly/MqRqC)
+* [Introducción a la programación asíncrona con Node.JS por Genbetadev.com](http://ow.ly/MqRkq)
+* [¿Node.js y JavaScript para hacer juegos?](http://ow.ly/MqRzz)
+
+##### Videos o Canales de Videos
 * [Video Introducción a Node.JS por DesarrolloWeb.com](https://www.youtube.com/watch?v=a7XOVa5rybg)
 * [Node.JS es mucho más que Javascript del lado del servidor por DesarrolloWeb.com](https://www.youtube.com/watch?v=9kk1A5_IaQ0)
 * [Arquitectura de la web con Node.JS por DesarrolloWeb.com](https://www.youtube.com/watch?v=M78gCRhqeUA)
+* [NodeJS require y NPM, Eventos y Streams por DesarrolloWeb.com](https://www.youtube.com/watch?v=nU4rUOleCfA)
+* [Canal en Youtube para conocer Node.JS por Josematube](https://www.youtube.com/playlist?list=PLJEglAUdzLXIvSSK6oZwZ0VmZKSFYFgx0)
+* [Código en GitHub del Canal en Youtube para conocer Node.JS por Josematube](https://github.com/josemalive/NodejsReference)
 
 #### Regular Expressions
 * [Learn Regex The Hard Way - Zed. A. Shaw](http://bit.ly/1FP4oJf)
