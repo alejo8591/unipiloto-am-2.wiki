@@ -45,6 +45,11 @@ En este espacio se colocara información, artículos, cursos, e-books y material
 ##### JavaScript: jQuery
 * [Fundamentos de jQuery](http://bit.ly/1OcD1YV)
 
+### Licenciamiento de Software
+##### Open Source y Software Libre
+* [About Open Source Licenses](http://opensource.org/licenses/)
+* [Comparison of free and open-source software licenses](http://ow.ly/MqA2x)
+
 ### MOOCs
 Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 * [Coursera](https://www.coursera.org/)
