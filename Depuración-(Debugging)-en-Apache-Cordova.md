@@ -2,9 +2,10 @@
 
 ## Estado del Arte
 
-La depuración para aplicaciones con Cordova no existen herramientas tan maduras como para aplicaciones nativas o para aplicaciones web. El principal obstáculo es que el navegador para ser depurado está en su dispositivo móvil o simulador. Esto hace que sea difícil de sincronizar los "breakpoints" o los "Stack Traces". No obstante, Existen herramientas útiles para este fin. Las siguientes herramientas son las que he venido trabajando y hasta el momento me han sido muy funcionales y se ha podido depurar de manera simple y con paciencia las Apps construidas.
+para depurar aplicaciones escritas con Cordova no existen todavía herramientas maduras como para aplicaciones nativas o para aplicaciones web. El principal "problema" es que el navegador donde va a depurar la App se encuentra en el dispositivo o en el emulador. Esto hace que sea difícil de sincronizar los "breakpoints" o los "Stack Traces". No obstante, Existen herramientas útiles para este fin. 
+Las siguientes herramientas son las que he venido trabajando y hasta el momento me han sido muy funcionales y se ha podido depurar de manera simple y con paciencia las Apps construidas.
  
-## Tecnicas
+## Técnicas
 
 ### Escritorio
 
