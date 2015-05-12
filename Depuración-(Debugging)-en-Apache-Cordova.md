@@ -57,7 +57,7 @@ Al escoger un navegador de escritorio, debe considerar la plataforma móvil a la
   </tr>
 </table>
 
-#### Imitando el entorno móvil
+#### Imitando el Entorno Móvil
 
 ##### Viewport
 
