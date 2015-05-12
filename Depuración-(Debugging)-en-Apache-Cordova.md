@@ -66,22 +66,19 @@ Esto es bastante sencilla. Sólo buscar la herramienta adecuada para que adapte 
 * [Chrome DevTools](https://developer.chrome.com/devtools)
 * [Firefox Developer Edition](https://developer.mozilla.org/en-US/docs/Tools)
 
-##### Touch Events
+##### Touch Eventos
 
-In Google Chrome, you can open the WebInspector Settings (gear in the bottom right of WebInspector) to enable Touch Event emulation.
+En Google Chrome, puedes abrir las Opciones del WebInspector; para habilitar la emulación Evento Touch.
 
-#### Debugging your Application
+#### Depuración de la App
 
-With the desktop browser, you can leverage the browser's debugging tools. In a WebKit browser, you can open WebInspector to inspect the DOM and debug JavaScript. Most other browsers have an equivalent debugging tool.
+Con el navegador de escritorio, puede aprovechar las herramientas de depuración de tu navegador. En un navegador con motor WebKit, puede abrir WebInspector para inspeccionar el DOM y depurar JavaScript. La mayoría de los otros navegadores tienen una herramienta de depuración equivalente.
 
-<a href="#" name="additional-tools"></a>
-#### Additional Tools
+<a href="#" name="Herramientas-Adicionales"></a>
+#### Herramientas Adicionales
 
-- [PhoneGap Emulator](http://emulate.phonegap.com) uses Ripple to emulate the PhoneGap API.
-- [Ripple Emulator](http://ripple.incubator.apache.org/) emulates the PhoneGap API.
-- [ScreenQueri.es](http://screenqueri.es/) to preview exact device screen sizes.
-- [thumbs.js](http://mwbrooks.github.com/thumbs.js/) is a TouchEvent polyfill.
-- [PhoneGap Desktop](https://github.com/jxp/phonegap-desktop) is a mocking library for the PhoneGap API.
+* [Ripple Emulator](http://ripple.incubator.apache.org/) emula parte de la API de Apache Cordova.
+* [ScreenQueri.es](http://screenqueri.es/) para previsualizar los tamaños de pantalla de dispositivos de manera exacta exacta.
 
 ### Remote Web Inspector
 
