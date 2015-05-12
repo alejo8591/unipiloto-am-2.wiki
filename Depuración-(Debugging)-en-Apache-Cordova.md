@@ -4,21 +4,21 @@
 
 La depuración para aplicaciones con Cordova no existen herramientas tan maduras como para aplicaciones nativas o para aplicaciones web. El principal obstáculo es que el navegador para ser depurado está en su dispositivo móvil o simulador. Esto hace que sea difícil de sincronizar los "breakpoints" o los "Stack Traces". No obstante, Existen herramientas útiles para este fin.
  
-## Techniques
+## Tecnicas
 
-### Desktop
+### Escritorio
 
-The desktop browser is a powerful tool for mobile web development. Surprisingly, the majority of your mobile development can be previewed and debugged in your desktop browser. The main pitfalls of using a desktop browser compared to mobile browser are rendering accuracy, JavaScript performance, and API availability. However, these pitfalls can be overcame with some [Additional Tools](#additional-tools)
+El navegador de escritorio es una herramienta poderosa para el desarrollo web móvil. Sorprendentemente, la mayoría de su desarrollo móvil se puede previsualizar y depurar en el navegador. Los principales escollos de la utilización de un navegador de escritorio en comparación con navegador móvil prestan precisión, rendimiento de JavaScript, y la disponibilidad de la API. Sin embargo, estas trampas pueden ser vencido con algunos [Herramientas adicionales](#Herramientas-Adicionales)
 
-#### Picking a Desktop Browser
+#### En Base a un Navegador de Escritorio
 
-When picking a desktop browser, you must consider your targeted mobile platform. Each mobile platform uses a different browser and while you cannot find exact same browser on the desktop, you can match the browser engines. Below is a table that lists desktops browsers for each platform:
+Al escoger un navegador de escritorio, debe considerar la plataforma móvil a la cual va dirigido el desarrollo. Cada plataforma móvil utiliza un navegador diferente y mientras que usted no pueda encontrar exactamente el mismo navegador en el escritorio, puede coincidir con los motores del navegador. A continuación se muestra una tabla que enumera los escritorios de los navegadores para cada plataforma:
 
 <table>
   <tr>
-    <th>Mobile Platform</th>
-    <th>Mobile Browser Engine</th>
-    <th>Compatible Desktop Browsers</th>
+    <th>Plataforma Móvil</th>
+    <th>Motor del Navegador Móvil</th>
+    <th>Navegador de Escritorio Compatible</th>
   </tr>
   <tr>
     <td>Android</td>
@@ -57,11 +57,14 @@ When picking a desktop browser, you must consider your targeted mobile platform.
   </tr>
 </table>
 
-#### Mimicking the Mobile Environment
+#### Imitando el entorno móvil
 
 ##### Viewport
 
-This is fairly straight-forward. Just resize your desktop browser window to be roughly the size of a mobile viewport.
+Esto es bastante sencilla. Sólo buscar la herramienta adecuada para que adapte las diferentes resoluciones presentes en los dispositivos móviles. Dos herramientas para este fin:
+
+* [Chrome DevTools](https://developer.chrome.com/devtools)
+* [Firefox Developer Edition](https://developer.mozilla.org/en-US/docs/Tools)
 
 ##### Touch Events
 
