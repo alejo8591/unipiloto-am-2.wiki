@@ -84,8 +84,10 @@ Con el navegador de escritorio, puede aprovechar las herramientas de depuración
 
 [WEINRE](http://people.apache.org/~pmuellr/weinre-docs/latest/) es una herramienta de depuración prácticamente depura cualquier navegador de forma remota. No es a mejor herramienta para depurar, pero le da una vista en vivo del DOM y el acceso a la consola de JavaScript. Desafortunadamente, no hay "breakpoints" o "Stack Traces", pero la consola de JavaScript pueden prestar pistas sobre errores.
 
-### FIREFOX OS
+### Firefox OS
 
-Para los desarrolladores, lo más importante es entender que la totalidad de la interfaz de usuario es una aplicación Web capaz de mostrar y lanzar otras aplicaciones Web. Cualquier aplicación que usted haga a la interfaz de usuario y cualquier aplicación que usted cree para ejecutarse en Firefox OS son aplicaciones Web creadas usando HTML, CSS y JavaScript, aunque con un amplio acceso al hardware del dispositivo y los servicios del equipo. [Tomado de la fuente oficia de Firefox OS](http://ow.ly/MS9SK)
+> Para los desarrolladores, lo más importante es entender que la totalidad de la interfaz de usuario es una aplicación Web capaz de mostrar y lanzar otras aplicaciones Web. Cualquier aplicación que usted haga a la interfaz de usuario y cualquier aplicación que usted cree para ejecutarse en Firefox OS son aplicaciones Web creadas usando HTML, CSS y JavaScript, aunque con un amplio acceso al hardware del dispositivo y los servicios del equipo. [Tomado de la fuente oficia de Firefox OS](http://ow.ly/MS9SK)
 
-[Base y fuente de la pagina](http://bit.ly/1EBusl1)
+En base a esta definición y la experiencia construyendo Apps; Firefox OS es una herramienta ideal para depurar HTML5, CSS3, JavaScript y algo muy importante que puede llegar a ser el consumo de APIs ya sea a través de un API construida por el equipo de desarrollo o algún API externa y/o de terceros.
+
+[Base y parte fuente de esta pagina](http://bit.ly/1EBusl1)
