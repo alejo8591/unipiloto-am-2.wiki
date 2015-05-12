@@ -2,7 +2,7 @@
 
 ## Estado del Arte
 
-La depuración para aplicaciones con Cordova no existen herramientas tan maduras como para aplicaciones nativas o para aplicaciones web. El principal obstáculo es que el navegador para ser depurado está en su dispositivo móvil o simulador. Esto hace que sea difícil de sincronizar los "breakpoints" o los "Stack Traces". No obstante, Existen herramientas útiles para este fin.
+La depuración para aplicaciones con Cordova no existen herramientas tan maduras como para aplicaciones nativas o para aplicaciones web. El principal obstáculo es que el navegador para ser depurado está en su dispositivo móvil o simulador. Esto hace que sea difícil de sincronizar los "breakpoints" o los "Stack Traces". No obstante, Existen herramientas útiles para este fin. Las siguientes herramientas son las que he venido trabajando y hasta el momento me han sido muy funcionales y se ha podido depurar de manera simple y con paciencia las Apps construidas.
  
 ## Tecnicas
 
@@ -83,3 +83,9 @@ Con el navegador de escritorio, puede aprovechar las herramientas de depuración
 #### WEb INspector REmote (WEINRE)
 
 [WEINRE](http://people.apache.org/~pmuellr/weinre-docs/latest/) es una herramienta de depuración prácticamente depura cualquier navegador de forma remota. No es a mejor herramienta para depurar, pero le da una vista en vivo del DOM y el acceso a la consola de JavaScript. Desafortunadamente, no hay "breakpoints" o "Stack Traces", pero la consola de JavaScript pueden prestar pistas sobre errores.
+
+### FIREFOX OS
+
+Para los desarrolladores, lo más importante es entender que la totalidad de la interfaz de usuario es una aplicación Web capaz de mostrar y lanzar otras aplicaciones Web. Cualquier aplicación que usted haga a la interfaz de usuario y cualquier aplicación que usted cree para ejecutarse en Firefox OS son aplicaciones Web creadas usando HTML, CSS y JavaScript, aunque con un amplio acceso al hardware del dispositivo y los servicios del equipo. [Tomado de la fuente oficia de Firefox OS](http://ow.ly/MS9SK)
+
+[Base y fuente de la pagina](http://bit.ly/1EBusl1)
