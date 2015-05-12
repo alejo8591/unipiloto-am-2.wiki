@@ -6,7 +6,7 @@ En este espacio se colocara información, artículos, cursos, e-books y material
 * [Introducción a CSS - Conceptos básicos y necesarios](http://bit.ly/1Hqc7wF)
 * [Estructura con CSS - Conceptos básicos](http://bit.ly/1PKFHk2)
 * [CSS avanzado](http://bit.ly/1FSuiJg)
-* [Guía Completa de CSS3](http://bit.ly/1JJpW8H)
+* [Guía Completa de CSS3](http://bit.ly/1Fh7aY3)
 
 ### Git
 * [Git Immersion en Español; comandos y características de este sistema de control de versiones](http://bit.ly/1FSulER)
