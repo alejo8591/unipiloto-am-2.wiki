@@ -1,4 +1,4 @@
-# Material de Apoyo y Complemento para Diplomado-AM3
+# Material de Apoyo y Complemento para Diplomado-AM2
 
 En este espacio se colocara información, artículos, cursos, e-books y material que pueda servir de apoyo y complemento para el Diplomado de Desarrollo de Aplicaciones Móviles 3 algunos en español (los básicos para aprender) y el resto en ingles:
 
